@@ -26,3 +26,5 @@ DataGrid can help make your data stand out to your readers. Basically a grid is 
     <span data-dojo-type="weblabs/datagrid/dataGrid"
       data-dojo-props="structure:layout, store:storeData, pagination :{recordsPerPage:15,} "></span>
     </body>
+
+In order to use a Dojo module or widget, you have to load the module with 'require(‘modulename’)' Layout is the structure 
