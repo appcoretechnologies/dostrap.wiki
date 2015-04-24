@@ -27,5 +27,7 @@ DataGrid can help make your data stand out to your readers. Basically a grid is 
       data-dojo-props="structure:layout, store:storeData, pagination :{recordsPerPage:15,} "></span>
     </body>
 
-In order to use a Dojo module or widget, you have to load the module with 'require(‘modulename’)' Layout is an array of structure which is the input to Datarid Widget.
+In order to use a Dojo module or widget, you have to load the module with 'require(‘modulename’)' Layout is an array of structure which is the input to DataGrid Widget.
 
+## Usage
+DataGrid can be coded in declaratively in HTML markup or programmatically in JavaScript.
