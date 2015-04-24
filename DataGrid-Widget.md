@@ -30,4 +30,10 @@ DataGrid can help make your data stand out to your readers. Basically a grid is 
 In order to use a Dojo module or widget, you have to load the module with 'require(‘modulename’)' Layout is an array of structure which is the input to DataGrid Widget.
 
 ## Usage
-DataGrid can be coded in declaratively in HTML markup or programmatically in JavaScript.
+DataGrid can be coded declaratively in HTML markup or programmatically in JavaScript. In programmatic the lifecycle of dojo is followed.
+
+    postCreate: function () {
+            this.inherited(arguments);
+            this._setStructure(this.structure);
+            this._setStore(this.store);
+    },
