@@ -30,19 +30,12 @@ DataGrid can help make your data stand out to your readers. Basically a grid is 
 In order to use a Dojo module or widget, you have to load the module with 'require(‘modulename’)' Layout is an array of structure which is the input to DataGrid Widget.
 
 ## Usage
-DataGrid can be coded declaratively in HTML markup or programmatically in JavaScript. In programmatic the lifecycle of dojo as been followed. PostCreate is typically the workhorse of a widget. Widget gets rendered in postCreate function.
+DataGrid can be coded declaratively in HTML markup or programmatically in JavaScript. 
 
-    postCreate: function () {
-            this.inherited(arguments);
-            this._setStructure(this.structure);
-            this._setStore(this.store);
-    },
-
-In setStructure function, structure is passed as a parameter through which input to the Headercell of the Datagrid have been passed and setupHeaderCell function create the Headercell. 
-    _setStructure: function (structure) {
+   _setStructure: function (structure) {
             array.forEach(structure, this.setupHeaderCell, this);
         },
         setupHeaderCell: function (structure) {
             var headerCell = new HeaderCell(structure);
             domConstruct.place(headerCell.labelNode, this.viewsHeaderNode);
-    },
+        },
