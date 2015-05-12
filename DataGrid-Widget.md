@@ -20,22 +20,27 @@ DataGrid can help make your data stand out to your readers. Basically a grid is 
         }}
     ];
 </script>
+In order to use a Dojo module or widget, you have to load the module with 'require(‘modulename’)' Layout is an array of structure which is the input to DataGrid Widget.
+
+## Usage
+Just as there are two ways to create a widget instances - declarative and programmatic.
 
     <body>
     <div data-dojo-id="storeData" data-dojo-type="dojo/store/JsonRest" data-dojo-props='target:"./json   /data.json"'></div>
     <span data-dojo-type="weblabs/datagrid/dataGrid"
       data-dojo-props="structure:layout, store:storeData, pagination :{recordsPerPage:15,} "></span>
-    </body>
+    </body>    
 
-In order to use a Dojo module or widget, you have to load the module with 'require(‘modulename’)' Layout is an array of structure which is the input to DataGrid Widget.
+data-dojo-id
+   data-dojo-id assigns widget into global namespace, so that you can access the fragment directly.
 
-## Usage
-DataGrid can be coded declaratively in HTML markup or programmatically in JavaScript. 
+data-dojo-type
+   The most common way the declarative syntax is used is to instantiate widgets. The way this is accomplished is by adding a special attribute to your markup.In this example dataGrid widget and JsonRest widget have been instantiated.
 
-   _setStructure: function (structure) {
-            array.forEach(structure, this.setupHeaderCell, this);
-        },
-        setupHeaderCell: function (structure) {
-            var headerCell = new HeaderCell(structure);
-            domConstruct.place(headerCell.labelNode, this.viewsHeaderNode);
-        },
+data-dojo-props
+  Custom widget parameters are put into the data-dojo-props field. In this example the JsonRest widget is customized by targeting to input file(data.json) and dataGrid widget is customized by structure, store and pagination. structure is nothing but the layout which contains array of structure, store contains global namespace and pagination is the records Per Page to be displayed.
+
+   
+
+
+    
