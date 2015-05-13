@@ -31,16 +31,17 @@ Just as there are two ways to create a widget instances - declarative and progra
       data-dojo-props="structure:layout, store:storeData, pagination :{recordsPerPage:15,} "></span>
     </body>    
 
-data-dojo-id
+**data-dojo-id**
    data-dojo-id assigns widget into global namespace, so that you can access the fragment directly.
 
-data-dojo-type
+**data-dojo-type**
    The most common way the declarative syntax is used is to instantiate widgets. The way this is accomplished is by adding a special attribute to your markup.In this example dataGrid widget and JsonRest widget have been instantiated.
 
-data-dojo-props
+**data-dojo-props**
   Custom widget parameters are put into the data-dojo-props field. In this example the JsonRest widget is customized by targeting to input file(data.json) and dataGrid widget is customized by structure, store and pagination. structure is nothing but the layout which contains array of input, store contains global namespace and pagination is the records Per Page to be displayed.
 
-   
-
-
-    
+**Layout**
+  In this example, layout consist of an label, field, widgetType, widetLayout and getWidgetParams.
+    **Label**
+      Label is nothing but the label given to button.
+    **Field**
