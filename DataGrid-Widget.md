@@ -38,13 +38,13 @@ Just as there are two ways to create a widget instances - declarative and progra
    The most common way the declarative syntax is used is to instantiate widgets. The way this is accomplished is by adding a special attribute to your markup.In this example dataGrid widget and JsonRest widget have been instantiated.
 
 **data-dojo-props:**
-  Custom widget parameters are put into the data-dojo-props field. In this example the JsonRest widget is customized by targeting to input file(data.json) and dataGrid widget is customized by structure, store and pagination. structure is nothing but the layout which contains array of input, store contains global namespace and pagination is the records Per Page to be displayed.
+  Custom widget parameters are put into the data-dojo-props field. In this example the JsonRest widget is customized by targeting to data store(data.json) and dataGrid widget is customized by structure, store and pagination. structure is nothing but the layout which contains array of input, store contains global namespace and pagination is the records Per Page to be displayed.
 
-**Layout:**
-  In this example, layout consist of an `label, field, widgetType, widetLayout and getWidgetParams`.
+**Layout array in detail:**
+  In dataGrid widget, layout consist of an `label, field, widgetType, widetLayout and getWidgetParams`.
 
    **Label:**
-   Label is nothing but the label given to button.
+   Label is nothing but the label given to an headerCell.
    
    **Field:**
    Field are the key words for mapping of the columns. For example here field consist of an 'id' it means whole column value is mapped from data store using key word 'id'.
