@@ -33,18 +33,19 @@ There are two ways to create a widget instances - declarative and programmatic.
 
 **Layout:**
   In dataGrid widget, layout consist of an `label, field, widgetType, widetLayout and getWidgetParams.
-  
-      var layout = [
+        
+   **Label:**
+   Label is nothing but the label given to an headerCell.
+   
+   **Field:**
+   Field are the key words for mapping of the columns. For example here field consist of an 'id' it means whole Index column value is mapped from data store using key word 'id', 
+    
+    var layout = [
         {label: 'Index', field: 'id' },
         {label: 'test', field: 'test'},
         {label: 'Date', field: 'date'}, 
     ];
-  **Label:**
-   Label is nothing but the label given to an headerCell.
-   
-   **Field:**
-   Field are the key words for mapping of the columns. For example here field consist of an 'id' it means whole column value is mapped from data store using key word 'id'.
-
+![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/labelandfield.png)
   **widgetType:**
   WidgetType is the type of widget to be loaded. For example here button widget is loaded. If widgetType is mentioned then we don't need to mention about field because widgetype itself will take care of mapping.
 
