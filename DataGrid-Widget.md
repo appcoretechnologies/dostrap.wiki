@@ -41,7 +41,7 @@ Just as there are two ways to create a widget instances - declarative and progra
   Custom widget parameters are put into the data-dojo-props field. In this example the JsonRest widget is customized by targeting to input file(data.json) and dataGrid widget is customized by structure, store and pagination. structure is nothing but the layout which contains array of input, store contains global namespace and pagination is the records Per Page to be displayed.
 
 **Layout**
-  In this example, layout consist of an label, field, widgetType, widetLayout and getWidgetParams.
+  In this example, layout consist of an `label, field, widgetType, widetLayout and getWidgetParams`.
 
    **Label**
       Label is nothing but the label given to button.
