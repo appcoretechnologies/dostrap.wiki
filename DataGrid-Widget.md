@@ -43,6 +43,6 @@ Just as there are two ways to create a widget instances - declarative and progra
 **Layout**
   In this example, layout consist of an label, field, widgetType, widetLayout and getWidgetParams.
 
-    **Label**
+   **Label**
       Label is nothing but the label given to button.
-    **Field**
+   **Field**
