@@ -45,5 +45,5 @@ Just as there are two ways to create a widget instances - declarative and progra
 
    **Label**
 
-     Label is nothing but the label given to button.
+   Label is nothing but the label given to button.
    **Field**
