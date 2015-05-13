@@ -56,3 +56,4 @@ Just as there are two ways to create a widget instances - declarative and progra
   WidgetLayout consists of parameter of widgets. For example button widget as two parameter label and  type. Label parameter consist of special character '@' it means that input to button label is taken from data store, if '@' is not mentioned then button label will be taken directly from the user file.
 
   **getWidgetParams**
+  getWidgetParams is an alternative method to read params, this method is used when user itself wants to take care of parameter. For example here the date is read directly through item and stored in variable params. Later params is returned back to function. 
