@@ -43,7 +43,7 @@ Just as there are two ways to create a widget instances - declarative and progra
 **Layout:**
   In dataGrid widget, layout consist of an `label, field, widgetType, widetLayout and getWidgetParams.
   
- &nbsp;&nbsp;&nbsp;&nbsp; **Label:**
+  **Label:**
    Label is nothing but the label given to an headerCell.
    
    **Field:**
