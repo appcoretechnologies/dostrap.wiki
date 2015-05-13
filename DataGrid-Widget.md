@@ -57,3 +57,7 @@ Just as there are two ways to create a widget instances - declarative and progra
 
   **getWidgetParams**
   getWidgetParams is an alternative method to read params, this method is used when user itself wants to take care of parameter. For example here the date is read directly through item and stored in variable params. Later params is returned back to function. 
+
+  **Events**
+  An Event can be something the browser does, or something a user does. Often, when events happen, you may want to do something. For example button widget is loaded and when button is clicked you want to get pop out message saying button is clicked , which can be handled in events.
+  
