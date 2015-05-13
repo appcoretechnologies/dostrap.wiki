@@ -53,4 +53,6 @@ Just as there are two ways to create a widget instances - declarative and progra
   WidgetType is the type of widget to be loaded. For example here button widget is loaded. If widgetType is mentioned then we don't need to mention about field because widgetype itself will take care of mapping.
 
   **widgetLayout**
-  WidgetLayout consists of parameter of widgetType. For example button widget as two parameter label and type. Label parameter consist of special character '@' it means that input to button label is taken from data store, if '@' is not mentioned then button will be taken directly from the user file.
+  WidgetLayout consists of parameter of widgets. For example button widget as two parameter label and  type. Label parameter consist of special character '@' it means that input to button label is taken from data store, if '@' is not mentioned then button label will be taken directly from the user file.
+
+  **getWidgetParams**
