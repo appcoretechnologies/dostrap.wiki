@@ -59,7 +59,7 @@ There are two ways to create a widget instances - declarative and programmatic.
 
     var layout = [
         {label: 'Index', field: 'id' },
-        {label: 'test', widgetType: dostrap/form/buttons/Button, widgetLayout: {label: "@userName"}},
+        {label: 'test', widgetType: dostrap/form/buttons/Button, widgetLayout: {label: "@userName", type: "warning"}},
         {label: 'Date', field: 'date'}, 
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/buttonwithlabel.png)
@@ -67,7 +67,7 @@ if '@' is not mentioned then button label will be taken directly from the user f
 
     var layout = [
         {label: 'Index', field: 'id' },
-        {label: 'test', widgetType: dostrap/form/buttons/Button, widgetLayout: {label: "userName"}},
+        {label: 'test', widgetType: dostrap/form/buttons/Button, widgetLayout: {label: "userName", type: "warning"}},
         {label: 'Date', field: 'date'}, 
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/staticparameter.png)
