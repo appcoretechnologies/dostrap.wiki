@@ -55,7 +55,7 @@ There are two ways to create a widget instances - declarative and programmatic.
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/button.png)
   **widgetLayout:**
-  WidgetLayout consists of parameter of widgets. For example button widget as two parameter label and  type. Label parameter consist of special character '@' it means that input to button label is taken from data store, if '@' is not mentioned then button label will be taken directly from the user file.
+  WidgetLayout consists of parameter of widgets. For example button widget as two parameter label and  type. Label parameter consist of special character '@' it means that input to button label is taken from data store, 
 
     var layout = [
         {label: 'Index', field: 'id' },
@@ -63,6 +63,14 @@ There are two ways to create a widget instances - declarative and programmatic.
         {label: 'Date', field: 'date'}, 
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/buttonwithlabel.png)
+if '@' is not mentioned then button label will be taken directly from the user file.
+
+    var layout = [
+        {label: 'Index', field: 'id' },
+        {label: 'test', widgetType: dostrap/form/buttons/Button, widgetLayout: {label: "userName", type: "warning"}},
+        {label: 'Date', field: 'date'}, 
+    ];
+![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/staticparameter.png)
 
   **getWidgetParams:**
   getWidgetParams is an alternative method to read params, this method is used when user itself wants to take care of parameter. For example here the date is read directly through item and stored in variable params. Later params is returned back to function. 
