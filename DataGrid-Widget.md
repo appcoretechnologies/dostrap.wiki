@@ -47,7 +47,7 @@ There are two ways to create a widget instances - declarative and programmatic.
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/labelandfield.png)
 
   **widgetType:**
-  WidgetType is the type of widget to be loaded and when widgetType is loaded its mandatory to mention widgetLayout or getWidgetParams. For example here button widget is loaded. If widgetType is mentioned then we don't need to mention about field because widgetype itself will take care of mapping. Snippet shown below.
+  WidgetType is the type of widget to be loaded and when widgetType is loaded its mandatory to mention widgetLayout or getWidgetParams. For example here button widget is loaded. If widgetType is mentioned then field is not mandatory because widgetype itself will take care of mapping.
 
   **widgetLayout:**
   WidgetLayout consists of parameter of widgets. For example button widget as two parameter label and type. Label parameter consist of special character '@' it means that input to button label is taken from data store. Snippet shown below.
@@ -59,7 +59,7 @@ There are two ways to create a widget instances - declarative and programmatic.
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/buttonwithlabel.png)
 
-if '@' is not mentioned then button label will be taken directly from the user file. Snippet shown below.
+if '@' special character is not mentioned then button label will be taken directly from the user file. Snippet shown below.
 
     var layout = [
         {label: 'Index', field: 'id' },
