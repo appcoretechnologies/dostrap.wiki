@@ -88,4 +88,11 @@ if '@' is not mentioned then button label will be taken directly from the user f
 
   **Events:**
   An Event can be something the browser does, or something a user does. Often, when events happen, you may want to do something. For example button widget is loaded and when button is clicked you want to get pop out message saying button is clicked , which can be handled in events.
+
+  **Pagination**
+  Pagination is the process of dividing (content) into discrete pages. Pagination can be used when there are very few records to be accessed, in which case all records can be returned, and the user can use JavaScript to view the separate pages. For example Here we are displaying 5 records per page and page button are divided according to the data present in data store. Snippet shown below.
+
+    <span data-dojo-type="dostrap/datagrid/DataGrid"
+      data-dojo-props="structure:layout, store:storeData, pagination :{recordsPerPage:10} "></span>
+
   
