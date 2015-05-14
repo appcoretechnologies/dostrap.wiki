@@ -4,26 +4,25 @@
 DataGrid can help make your data stand out to your readers. Basically a grid is a kind of mini spreadsheet, commonly used to display details on master-detail forms. This tutorial takes a specific table from a json file or from the test file example and display it on a DataGridView. The datagrid widget has been designed to reduce development time and to require no specific knowledge from coding
 
     <script>
-        require(["dojo/parser"]);
-    </script>  
+    require(["dojo/parser"]);
+    </script>
     <script>
-    /*set up layout*/
     var layout = [
         {label: 'Index', field: 'id' },
-        {label: 'test', field: 'test', widgetType: "weblabs/buttons/button", widgetLayout: {label: "@userName", btnType: "warning"}, events: [
+        {label: 'test', widgetType: "dostrap/form/buttons/Button", widgetLayout: {label: "@userName", type: "warning"}, events: [
             {"click": function () {
             }}
-        ]},
-        {label: 'Date', field: 'date', widgetType: "weblabs/buttons/button", getWidgetParams: function (item) {
-            var params = {label: item.date};
+        ]},  // @ dynamic parameter, type:"i" static parameter
+        {label: 'Date', widgetType: "dostrap/form/buttons/Button", getWidgetParams: function (item) {
+            var params = {label: item.date, type: "info"};
             return params;
         }}
     ];
-</script>
-<body>
-    <div data-dojo-id="storeData" data-dojo-type="dojo/store/JsonRest" data-dojo-props='target:"./json   /data.json"'></div>
-    <span data-dojo-type="weblabs/datagrid/dataGrid"
-      data-dojo-props="structure:layout, store:storeData, pagination :{recordsPerPage:15,} "></span>
+    </script>
+    <body>
+    <div data-dojo-id="storeData" data-dojo-type="dojo/store/JsonRest" data-dojo-props='target:"./json/data.json"'></div>
+    <span data-dojo-type="dostrap/datagrid/DataGrid"
+      data-dojo-props="structure:layout, store:storeData, pagination :{recordsPerPage:10} "></span>
     </body>    
 
 In order to use a Dojo module or widget, you have to load the module with 'require(‘modulename’)' Layout is an array of structure which is the input to DataGrid Widget.
@@ -49,6 +48,12 @@ There are two ways to create a widget instances - declarative and programmatic.
   **widgetType:**
   WidgetType is the type of widget to be loaded. For example here button widget is loaded. If widgetType is mentioned then we don't need to mention about field because widgetype itself will take care of mapping.
 
+    var layout = [
+        {label: 'Index', field: 'id' },
+        {label: 'test', dostrap/form/buttons/Button},
+        {label: 'Date', field: 'date'}, 
+    ];
+![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/button.png)
   **widgetLayout:**
   WidgetLayout consists of parameter of widgets. For example button widget as two parameter label and  type. Label parameter consist of special character '@' it means that input to button label is taken from data store, if '@' is not mentioned then button label will be taken directly from the user file.
 
