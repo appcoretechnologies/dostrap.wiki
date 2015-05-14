@@ -37,7 +37,7 @@ There are two ways to create a widget instances - declarative and programmatic.
    Label is nothing but the label given to an headerCell.
    
    **Field:**
-   Field are the key words for mapping of the columns. For example here field consist of an 'id' it means whole Index column value is mapped from data store using key word 'id', 
+   Field are the key words for mapping of the columns. For example here field consist of an 'id' it means whole Index column value is mapped from data store using key word 'id'.Snippet shown below.
     
     var layout = [
         {label: 'Index', field: 'id' },
@@ -46,7 +46,7 @@ There are two ways to create a widget instances - declarative and programmatic.
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/labelandfield.png)
   **widgetType:**
-  WidgetType is the type of widget to be loaded. For example here button widget is loaded. If widgetType is mentioned then we don't need to mention about field because widgetype itself will take care of mapping.
+  WidgetType is the type of widget to be loaded. For example here button widget is loaded. If widgetType is mentioned then we don't need to mention about field because widgetype itself will take care of mapping. Snippet shown below.
 
     var layout = [
         {label: 'Index', field: 'id' },
@@ -54,8 +54,9 @@ There are two ways to create a widget instances - declarative and programmatic.
         {label: 'Date', field: 'date'}, 
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/button.png)
+
   **widgetLayout:**
-  WidgetLayout consists of parameter of widgets. For example button widget as two parameter label and  type. Label parameter consist of special character '@' it means that input to button label is taken from data store, 
+  WidgetLayout consists of parameter of widgets. For example button widget as two parameter label and  type. Label parameter consist of special character '@' it means that input to button label is taken from data store. Snippet shown below.
 
     var layout = [
         {label: 'Index', field: 'id' },
@@ -63,7 +64,8 @@ There are two ways to create a widget instances - declarative and programmatic.
         {label: 'Date', field: 'date'}, 
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/buttonwithlabel.png)
-if '@' is not mentioned then button label will be taken directly from the user file.
+
+if '@' is not mentioned then button label will be taken directly from the user file. Snippet shown below.
 
     var layout = [
         {label: 'Index', field: 'id' },
@@ -73,7 +75,7 @@ if '@' is not mentioned then button label will be taken directly from the user f
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/staticparameter.png)
 
   **getWidgetParams:**
-  getWidgetParams is an alternative method to read params, this method is used when user itself wants to take care of parameter. For example here the date is read directly through item and stored in variable params. Later params is returned back to function.
+  getWidgetParams is an alternative method to read params, this method is used when user itself wants to take care of parameter. For example here the date is read directly through item and stored in variable params. Later params is returned back to function. Snippet shown below.
 
     var layout = [
         {label: 'Index', field: 'id' },
