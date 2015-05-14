@@ -37,7 +37,7 @@ There are two ways to create a widget instances - declarative and programmatic.
    Label is nothing but the label given to an headerCell.
    
    **Field:**
-   Field are the key words for mapping of the columns. For example here field consist of an 'id' it means whole Index column value is mapped from data store using key word 'id'.Snippet shown below.
+   Field are the key words for mapping of the columns. For example here field consist of an 'id' it means whole Index column value is mapped from data store using key word 'id'. Snippet shown below.
     
     var layout = [
         {label: 'Index', field: 'id' },
