@@ -59,7 +59,7 @@ There are two ways to create a widget instances - declarative and programmatic.
 
     var layout = [
         {label: 'Index', field: 'id' },
-        {label: 'test', widgetType: dostrap/form/buttons/Button, widgetLayout: {label: "@userName", type: "warning"}},
+        {label: 'test', widgetType: dostrap/form/buttons/Button, widgetLayout: {label: "@userName"}},
         {label: 'Date', field: 'date'}, 
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/buttonwithlabel.png)
@@ -67,13 +67,22 @@ if '@' is not mentioned then button label will be taken directly from the user f
 
     var layout = [
         {label: 'Index', field: 'id' },
-        {label: 'test', widgetType: dostrap/form/buttons/Button, widgetLayout: {label: "userName", type: "warning"}},
+        {label: 'test', widgetType: dostrap/form/buttons/Button, widgetLayout: {label: "userName"}},
         {label: 'Date', field: 'date'}, 
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/staticparameter.png)
 
   **getWidgetParams:**
-  getWidgetParams is an alternative method to read params, this method is used when user itself wants to take care of parameter. For example here the date is read directly through item and stored in variable params. Later params is returned back to function. 
+  getWidgetParams is an alternative method to read params, this method is used when user itself wants to take care of parameter. For example here the date is read directly through item and stored in variable params. Later params is returned back to function.
+
+    var layout = [
+        {label: 'Index', field: 'id' },
+        {label: 'test', widgetType: dostrap/form/buttons/Button, getWidgetParams: function (item) {
+            var params = {label: item.date, type: "info"};
+            return params;
+        }}
+    ];
+![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/datewithbutton.png)
 
   **Events:**
   An Event can be something the browser does, or something a user does. Often, when events happen, you may want to do something. For example button widget is loaded and when button is clicked you want to get pop out message saying button is clicked , which can be handled in events.
