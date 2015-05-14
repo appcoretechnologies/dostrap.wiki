@@ -45,18 +45,12 @@ There are two ways to create a widget instances - declarative and programmatic.
         {label: 'Date', field: 'date'}, 
     ];
 ![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/labelandfield.png)
-  **widgetType:**
-  WidgetType is the type of widget to be loaded. For example here button widget is loaded. If widgetType is mentioned then we don't need to mention about field because widgetype itself will take care of mapping. Snippet shown below.
 
-    var layout = [
-        {label: 'Index', field: 'id' },
-        {label: 'test', widgetType: dostrap/form/buttons/Button},
-        {label: 'Date', field: 'date'}, 
-    ];
-![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/button.png)
+  **widgetType:**
+  WidgetType is the type of widget to be loaded and when widgetType is loaded its mandatory to mention widgetLayout or getWidgetParams. For example here button widget is loaded. If widgetType is mentioned then we don't need to mention about field because widgetype itself will take care of mapping. Snippet shown below.
 
   **widgetLayout:**
-  WidgetLayout consists of parameter of widgets. For example button widget as two parameter label and  type. Label parameter consist of special character '@' it means that input to button label is taken from data store. Snippet shown below.
+  WidgetLayout consists of parameter of widgets. For example button widget as two parameter label and type. Label parameter consist of special character '@' it means that input to button label is taken from data store. Snippet shown below.
 
     var layout = [
         {label: 'Index', field: 'id' },
@@ -93,6 +87,6 @@ if '@' is not mentioned then button label will be taken directly from the user f
   Pagination is the process of dividing (content) into discrete pages. Pagination can be used when there are very few records to be accessed, in which case all records can be returned, and the user can use JavaScript to view the separate pages. For example Here we are displaying 5 records per page and page button are divided according to the data present in data store. Snippet shown below.
 
     <span data-dojo-type="dostrap/datagrid/DataGrid"
-      data-dojo-props="structure:layout, store:storeData, pagination :{recordsPerPage:10} "></span>
-
+      data-dojo-props="structure:layout, store:storeData, pagination :{recordsPerPage:5} "></span>
+![](https://github.com/appcoretechnologies/dostrap/blob/master/wiki%20images/pagination.png)
   
